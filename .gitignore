@@ -1,0 +1,9 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+*.pdf
+out_chunks/
+out_translated/
+work/
+CONTEXT.md
